@@ -298,6 +298,7 @@ RedirectMatch permanent "^/en/competitions/prix\-de\-lart\-de\-la\-mer\-et\-de\-
 RedirectMatch permanent "^/fr/equipe/duaa\-popere(/?)$" "/fr/-/duaa-popere/"
 RedirectMatch permanent "^/fr/fondation/la\-fondation/les\-ambassadeurs/ambassadeurs(/?)$" "/fr/fondation/les-communautes/ambassadeurs/"
 RedirectMatch permanent "^/politique\-de\-confidentialite(/?)$" "/fr/politique-de-confidentialite/"
+RedirectMatch permanent "^/fr/actualites/2026\-09\-25\-45e\-congres\-de\-lanel\-la\-fondation\-jacques\-rougerie\-academie\-des\-beaux\-arts\-engagee\-pour\-lavenir\-des\-1(/?)$" "/fr/actualites/2026-09-25-45e-congres-de-lanel-la-fondation-jacques-rougerie-academie-des-beaux-arts-engagee-pour-lavenir-des/"
 RedirectMatch permanent "^/fr/equipe/fondation\-jacques\-rougerie/actualites(/?)$" "/fr/-/jacques-rougerie-1/actualites/"
 RedirectMatch permanent "^/fr/equipe/claudie\-haignere(/?)$" "/fr/-/claudie-haignere/"
 RedirectMatch permanent "^/en/competition/prix\-darchitecture\-et\-dinnovation/sea(/?)$" "/en/competitions/architecture-and-innovation-awards/sea/"
